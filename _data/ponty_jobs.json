@@ -1,7 +1,20 @@
 {
   "generated_from": "Ponty",
-  "version": "e16a4b82add90533",
+  "version": "4ac884eccba3eecd",
   "jobs": [
+    {
+      "id": "18",
+      "title": "VVS-Montör till Dannbergs Mark & VVS",
+      "slug": "vvs-montor-till-dannbergs-mark-vvs",
+      "route_name": "vvs-montor-till-dannbergs-mark-vvs-18",
+      "route": "/lediga-jobb/vvs-montor-till-dannbergs-mark-vvs-18/",
+      "description": "Dannbergs Mark & VVS AB (DMV) grundades 2016 av Johan Dannberg och är ett väletablerat VVS-företag med rötterna i norrländsk yrkesstolthet. Med över 45 års samlad branscherfarenhet hos företagets ledning har DMV byggt…",
+      "organization": "Dannbergs Mark och VVS AB",
+      "location": "Göteborg",
+      "publish_date": "2026-12-01",
+      "status": "active",
+      "aliases": []
+    },
     {
       "id": "17",
       "title": "Tekniker inom Brandlarm",
@@ -40,19 +53,6 @@
       "organization": "B4D VVS AB",
       "location": "Storstockholm",
       "publish_date": "2026-11-27",
-      "status": "active",
-      "aliases": []
-    },
-    {
-      "id": "18",
-      "title": "VVS-Montör till Dannbergs Mark & VVS",
-      "slug": "vvs-montor-till-dannbergs-mark-vvs",
-      "route_name": "vvs-montor-till-dannbergs-mark-vvs-18",
-      "route": "/lediga-jobb/vvs-montor-till-dannbergs-mark-vvs-18/",
-      "description": "Dannbergs Mark & VVS AB (DMV) grundades 2016 av Johan Dannberg och är ett väletablerat VVS-företag med rötterna i norrländsk yrkesstolthet. Med över 45 års samlad branscherfarenhet hos företagets ledning har DMV byggt…",
-      "organization": "Dannbergs Mark och VVS AB",
-      "location": "Göteborg",
-      "publish_date": "2026-11-07",
       "status": "active",
       "aliases": []
     },
