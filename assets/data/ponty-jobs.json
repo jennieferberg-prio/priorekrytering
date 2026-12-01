@@ -1,7 +1,17 @@
 {
   "generated_from": "Ponty",
-  "version": "d963b848f0ea6dc4",
+  "version": "e16a4b82add90533",
   "jobs": [
+    {
+      "id": "17",
+      "title": "Tekniker inom Brandlarm",
+      "slug": "tekniker-inom-brandlarm",
+      "route": "/lediga-jobb/tekniker-inom-brandlarm-17/",
+      "organization": "SEAL Scandinavia AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-01",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-91-8e80.jpg"
+    },
     {
       "id": "8",
       "title": "PE Svetsare till Inmek",
@@ -31,16 +41,6 @@
       "location": "Göteborg",
       "publish_date": "2026-11-07",
       "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-79-31d3.jpg"
-    },
-    {
-      "id": "17",
-      "title": "Tekniker inom Brandlarm",
-      "slug": "tekniker-inom-brandlarm",
-      "route": "/lediga-jobb/tekniker-inom-brandlarm-17/",
-      "organization": "SEAL Scandinavia AB",
-      "location": "Storstockholm",
-      "publish_date": "2026-11-02",
-      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-91-8e80.jpg"
     },
     {
       "id": "16",

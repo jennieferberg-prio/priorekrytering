@@ -1,7 +1,20 @@
 {
   "generated_from": "Ponty",
-  "version": "d963b848f0ea6dc4",
+  "version": "e16a4b82add90533",
   "jobs": [
+    {
+      "id": "17",
+      "title": "Tekniker inom Brandlarm",
+      "slug": "tekniker-inom-brandlarm",
+      "route_name": "tekniker-inom-brandlarm-17",
+      "route": "/lediga-jobb/tekniker-inom-brandlarm-17/",
+      "description": "Är du en erfaren brandlarmstekniker som trivs med tekniska utmaningar, spännande projekt och kollegor som verkligen kan sin sak? Då kan SEAL Scandinavia vara din nästa arbetsgivare!",
+      "organization": "SEAL Scandinavia AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-01",
+      "status": "active",
+      "aliases": []
+    },
     {
       "id": "8",
       "title": "PE Svetsare till Inmek",
@@ -40,19 +53,6 @@
       "organization": "Dannbergs Mark och VVS AB",
       "location": "Göteborg",
       "publish_date": "2026-11-07",
-      "status": "active",
-      "aliases": []
-    },
-    {
-      "id": "17",
-      "title": "Tekniker inom Brandlarm",
-      "slug": "tekniker-inom-brandlarm",
-      "route_name": "tekniker-inom-brandlarm-17",
-      "route": "/lediga-jobb/tekniker-inom-brandlarm-17/",
-      "description": "Är du en erfaren brandlarmstekniker som trivs med tekniska utmaningar, spännande projekt och kollegor som verkligen kan sin sak? Då kan SEAL Scandinavia vara din nästa arbetsgivare!",
-      "organization": "SEAL Scandinavia AB",
-      "location": "Storstockholm",
-      "publish_date": "2026-11-02",
       "status": "active",
       "aliases": []
     },
