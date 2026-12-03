@@ -1,7 +1,20 @@
 {
   "generated_from": "Ponty",
-  "version": "4ac884eccba3eecd",
+  "version": "5db33daebaa86eaa",
   "jobs": [
+    {
+      "id": "5",
+      "title": "VVS-Montör",
+      "slug": "vvs-montor",
+      "route_name": "vvs-montor-5",
+      "route": "/lediga-jobb/vvs-montor-5/",
+      "description": "Vill du jobba som VVS-Montör på ett stabilt bolag som har funnits sedan 1989, med spännande projekt, en trivsam arbetsmiljö och möjlighet till personlig utveckling. Du kommer till ett företag med högt i tak och en…",
+      "organization": "KA VVS Service AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-03",
+      "status": "active",
+      "aliases": []
+    },
     {
       "id": "18",
       "title": "VVS-Montör till Dannbergs Mark & VVS",
@@ -57,21 +70,6 @@
       "aliases": []
     },
     {
-      "id": "16",
-      "title": "Elektriker till KNG Elkonsult & Installation",
-      "slug": "elektriker-till-kng-elkonsult-installation",
-      "route_name": "elektriker-till-kng-elkonsult-installation-16",
-      "route": "/lediga-jobb/elektriker-till-kng-elkonsult-installation-16/",
-      "description": "Är du en erfaren Elektriker som trivs med frihet under ansvar, varierande arbetsdagar och möjligheten att utvecklas? Då kan KNG El Konsult & Installation AB vara din nästa arbetsgivare!",
-      "organization": "Kng El Konsult Och Installation Ab",
-      "location": "Storstockholm",
-      "publish_date": "2026-11-02",
-      "status": "active",
-      "aliases": [
-        "serviceelektriker-till-kng-elkonsult-installation-16"
-      ]
-    },
-    {
       "id": "1",
       "title": "Spontanansökan",
       "slug": "spontanansokan",
@@ -83,6 +81,21 @@
       "publish_date": "2026-09-14",
       "status": "active",
       "aliases": []
+    },
+    {
+      "id": "16",
+      "title": "Elektriker till KNG Elkonsult & Installation",
+      "slug": "elektriker-till-kng-elkonsult-installation",
+      "route_name": "elektriker-till-kng-elkonsult-installation-16",
+      "route": "/lediga-jobb/elektriker-till-kng-elkonsult-installation-16/",
+      "description": "Är du en erfaren Elektriker som trivs med frihet under ansvar, varierande arbetsdagar och möjligheten att utvecklas? Då kan KNG El Konsult & Installation AB vara din nästa arbetsgivare!",
+      "organization": "Kng El Konsult Och Installation Ab",
+      "location": "Storstockholm",
+      "publish_date": "2026-11-02",
+      "status": "closed",
+      "aliases": [
+        "serviceelektriker-till-kng-elkonsult-installation-16"
+      ]
     },
     {
       "id": "20",
@@ -107,19 +120,6 @@
       "organization": "Gsons Fönsterputs AB",
       "location": "Storstockholm",
       "publish_date": "2026-11-09",
-      "status": "closed",
-      "aliases": []
-    },
-    {
-      "id": "5",
-      "title": "VVS-Montör",
-      "slug": "vvs-montor",
-      "route_name": "vvs-montor-5",
-      "route": "/lediga-jobb/vvs-montor-5/",
-      "description": "Vill du jobba som VVS-Montör på ett stabilt bolag som har funnits sedan 1989, med spännande projekt, en trivsam arbetsmiljö och möjlighet till personlig utveckling. Du kommer till ett företag med högt i tak och en…",
-      "organization": "KA VVS Service AB",
-      "location": "Storstockholm",
-      "publish_date": "2026-10-20",
       "status": "closed",
       "aliases": []
     },

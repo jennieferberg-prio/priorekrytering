@@ -1,7 +1,17 @@
 {
   "generated_from": "Ponty",
-  "version": "4ac884eccba3eecd",
+  "version": "5db33daebaa86eaa",
   "jobs": [
+    {
+      "id": "5",
+      "title": "VVS-Montör",
+      "slug": "vvs-montor",
+      "route": "/lediga-jobb/vvs-montor-5/",
+      "organization": "KA VVS Service AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-03",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-13-23f6.png"
+    },
     {
       "id": "18",
       "title": "VVS-Montör till Dannbergs Mark & VVS",
@@ -41,16 +51,6 @@
       "location": "Storstockholm",
       "publish_date": "2026-11-27",
       "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-82-284e.png"
-    },
-    {
-      "id": "16",
-      "title": "Elektriker till KNG Elkonsult & Installation",
-      "slug": "elektriker-till-kng-elkonsult-installation",
-      "route": "/lediga-jobb/elektriker-till-kng-elkonsult-installation-16/",
-      "organization": "Kng El Konsult Och Installation Ab",
-      "location": "Storstockholm",
-      "publish_date": "2026-11-02",
-      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-78-ab20.png"
     },
     {
       "id": "1",
