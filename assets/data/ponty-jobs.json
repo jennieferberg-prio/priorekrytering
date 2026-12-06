@@ -1,7 +1,17 @@
 {
   "generated_from": "Ponty",
-  "version": "5db33daebaa86eaa",
+  "version": "4dc57a7ebf363a98",
   "jobs": [
+    {
+      "id": "21",
+      "title": "Projektledare Brandlarm till SEAL Scandinavia Stockholm",
+      "slug": "projektledare-brandlarm-till-seal-scandinavia-stockholm",
+      "route": "/lediga-jobb/projektledare-brandlarm-till-seal-scandinavia-stockholm-21/",
+      "organization": "SEAL Scandinavia AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-06",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-91-8e80.jpg"
+    },
     {
       "id": "5",
       "title": "VVS-Montör",

@@ -1,7 +1,20 @@
 {
   "generated_from": "Ponty",
-  "version": "5db33daebaa86eaa",
+  "version": "4dc57a7ebf363a98",
   "jobs": [
+    {
+      "id": "21",
+      "title": "Projektledare Brandlarm till SEAL Scandinavia Stockholm",
+      "slug": "projektledare-brandlarm-till-seal-scandinavia-stockholm",
+      "route_name": "projektledare-brandlarm-till-seal-scandinavia-stockholm-21",
+      "route": "/lediga-jobb/projektledare-brandlarm-till-seal-scandinavia-stockholm-21/",
+      "description": "Är du en erfaren projektledare inom brandlarm som vill arbeta med stora, spännande projekt hos ett stabilt och lönsamt bolag med ett starkt renommé i branschen?\nPrio Rekrytering har nu fått förtroendet att hjälpa SEAL…",
+      "organization": "SEAL Scandinavia AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-06",
+      "status": "active",
+      "aliases": []
+    },
     {
       "id": "5",
       "title": "VVS-Montör",
