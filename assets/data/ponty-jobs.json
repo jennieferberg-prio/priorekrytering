@@ -1,7 +1,17 @@
 {
   "generated_from": "Ponty",
-  "version": "fe088585c6686c71",
+  "version": "0939e8486e6e595b",
   "jobs": [
+    {
+      "id": "15",
+      "title": "Ansvarig VVS-Montör/Ledande montör med stora möjligheter",
+      "slug": "ansvarig-vvs-montor-ledande-montor-med-stora-mojligheter",
+      "route": "/lediga-jobb/ansvarig-vvs-montor-ledande-montor-med-stora-mojligheter-15/",
+      "organization": "B4D VVS AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-13",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-82-284e.png"
+    },
     {
       "id": "21",
       "title": "Projektledare Brandlarm till SEAL Scandinavia Stockholm",
@@ -51,16 +61,6 @@
       "location": "Storstockholm",
       "publish_date": "2026-11-27",
       "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-29-c107.png"
-    },
-    {
-      "id": "15",
-      "title": "Ansvarig VVS-Montör/Ledande montör med stora möjligheter",
-      "slug": "ansvarig-vvs-montor-ledande-montor-med-stora-mojligheter",
-      "route": "/lediga-jobb/ansvarig-vvs-montor-ledande-montor-med-stora-mojligheter-15/",
-      "organization": "B4D VVS AB",
-      "location": "Storstockholm",
-      "publish_date": "2026-11-27",
-      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-82-284e.png"
     },
     {
       "id": "1",

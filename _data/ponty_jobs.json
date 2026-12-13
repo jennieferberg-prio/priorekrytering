@@ -1,7 +1,20 @@
 {
   "generated_from": "Ponty",
-  "version": "fe088585c6686c71",
+  "version": "0939e8486e6e595b",
   "jobs": [
+    {
+      "id": "15",
+      "title": "Ansvarig VVS-Montör/Ledande montör med stora möjligheter",
+      "slug": "ansvarig-vvs-montor-ledande-montor-med-stora-mojligheter",
+      "route_name": "ansvarig-vvs-montor-ledande-montor-med-stora-mojligheter-15",
+      "route": "/lediga-jobb/ansvarig-vvs-montor-ledande-montor-med-stora-mojligheter-15/",
+      "description": "Är du VVS-Montör och vill utvecklas snabbt med mer ansvar och på sikt möjlighet till delägarskap?",
+      "organization": "B4D VVS AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-13",
+      "status": "active",
+      "aliases": []
+    },
     {
       "id": "21",
       "title": "Projektledare Brandlarm till SEAL Scandinavia Stockholm",
@@ -68,19 +81,6 @@
       "aliases": [
         "pe-svetsare-8"
       ]
-    },
-    {
-      "id": "15",
-      "title": "Ansvarig VVS-Montör/Ledande montör med stora möjligheter",
-      "slug": "ansvarig-vvs-montor-ledande-montor-med-stora-mojligheter",
-      "route_name": "ansvarig-vvs-montor-ledande-montor-med-stora-mojligheter-15",
-      "route": "/lediga-jobb/ansvarig-vvs-montor-ledande-montor-med-stora-mojligheter-15/",
-      "description": "Är du VVS-Montör och vill utvecklas snabbt med mer ansvar och på sikt möjlighet till delägarskap?",
-      "organization": "B4D VVS AB",
-      "location": "Storstockholm",
-      "publish_date": "2026-11-27",
-      "status": "active",
-      "aliases": []
     },
     {
       "id": "1",
