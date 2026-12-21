@@ -1,6 +1,6 @@
 {
   "generated_from": "Ponty",
-  "version": "6b60920acedf8909",
+  "version": "a43aec8b65d9c046",
   "jobs": [
     {
       "id": "22",
@@ -14,6 +14,22 @@
       "publish_date": "2026-12-21",
       "status": "active",
       "aliases": []
+    },
+    {
+      "id": "16",
+      "title": "Elektriker med erfarenhet inom elkraft och eldistribution",
+      "slug": "elektriker-med-erfarenhet-inom-elkraft-och-eldistribution",
+      "route_name": "elektriker-med-erfarenhet-inom-elkraft-och-eldistribution-16",
+      "route": "/lediga-jobb/elektriker-med-erfarenhet-inom-elkraft-och-eldistribution-16/",
+      "description": "Är du en erfaren Elektriker som trivs med frihet under ansvar, varierande arbetsdagar och möjligheten att utvecklas? Då kan KNG El Konsult & Installation AB vara din nästa arbetsgivare!",
+      "organization": "Kng El Konsult Och Installation Ab",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-21",
+      "status": "active",
+      "aliases": [
+        "elektriker-till-kng-elkonsult-installation-16",
+        "serviceelektriker-till-kng-elkonsult-installation-16"
+      ]
     },
     {
       "id": "15",
@@ -107,21 +123,6 @@
       "publish_date": "2026-09-14",
       "status": "active",
       "aliases": []
-    },
-    {
-      "id": "16",
-      "title": "Elektriker till KNG Elkonsult & Installation",
-      "slug": "elektriker-till-kng-elkonsult-installation",
-      "route_name": "elektriker-till-kng-elkonsult-installation-16",
-      "route": "/lediga-jobb/elektriker-till-kng-elkonsult-installation-16/",
-      "description": "Är du en erfaren Elektriker som trivs med frihet under ansvar, varierande arbetsdagar och möjligheten att utvecklas? Då kan KNG El Konsult & Installation AB vara din nästa arbetsgivare!",
-      "organization": "Kng El Konsult Och Installation Ab",
-      "location": "Storstockholm",
-      "publish_date": "2026-11-02",
-      "status": "closed",
-      "aliases": [
-        "serviceelektriker-till-kng-elkonsult-installation-16"
-      ]
     },
     {
       "id": "20",

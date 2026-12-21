@@ -1,6 +1,6 @@
 {
   "generated_from": "Ponty",
-  "version": "6b60920acedf8909",
+  "version": "a43aec8b65d9c046",
   "jobs": [
     {
       "id": "22",
@@ -11,6 +11,16 @@
       "location": "Storstockholm",
       "publish_date": "2026-12-21",
       "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-134-17f1.png"
+    },
+    {
+      "id": "16",
+      "title": "Elektriker med erfarenhet inom elkraft och eldistribution",
+      "slug": "elektriker-med-erfarenhet-inom-elkraft-och-eldistribution",
+      "route": "/lediga-jobb/elektriker-med-erfarenhet-inom-elkraft-och-eldistribution-16/",
+      "organization": "Kng El Konsult Och Installation Ab",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-21",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-78-ab20.png"
     },
     {
       "id": "15",
