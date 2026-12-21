@@ -1,6 +1,6 @@
 {
   "generated_from": "Ponty",
-  "version": "a43aec8b65d9c046",
+  "version": "16ad642eeacabafe",
   "jobs": [
     {
       "id": "22",
@@ -11,6 +11,16 @@
       "location": "Storstockholm",
       "publish_date": "2026-12-21",
       "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-134-17f1.png"
+    },
+    {
+      "id": "17",
+      "title": "Tekniker inom Brandlarm",
+      "slug": "tekniker-inom-brandlarm",
+      "route": "/lediga-jobb/tekniker-inom-brandlarm-17/",
+      "organization": "SEAL Scandinavia AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-21",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-91-4b66.png"
     },
     {
       "id": "16",
@@ -61,16 +71,6 @@
       "location": "Göteborg",
       "publish_date": "2026-12-01",
       "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-79-31d3.jpg"
-    },
-    {
-      "id": "17",
-      "title": "Tekniker inom Brandlarm",
-      "slug": "tekniker-inom-brandlarm",
-      "route": "/lediga-jobb/tekniker-inom-brandlarm-17/",
-      "organization": "SEAL Scandinavia AB",
-      "location": "Storstockholm",
-      "publish_date": "2026-12-01",
-      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-91-4b66.png"
     },
     {
       "id": "8",

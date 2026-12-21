@@ -1,6 +1,6 @@
 {
   "generated_from": "Ponty",
-  "version": "a43aec8b65d9c046",
+  "version": "16ad642eeacabafe",
   "jobs": [
     {
       "id": "22",
@@ -10,6 +10,19 @@
       "route": "/lediga-jobb/reliningstekniker-till-rm-relining-22/",
       "description": "Är du en erfaren reningstekniker och redo för nästa steg i karriären? RM Relining är för fjärde året i rad ett Gasellföretag och 2026 landade de på 21:a plats i Sverge, på Gasellgalan. \n\nPrio Rekrytering har fått…",
       "organization": "RM Relining & Bygg AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-21",
+      "status": "active",
+      "aliases": []
+    },
+    {
+      "id": "17",
+      "title": "Tekniker inom Brandlarm",
+      "slug": "tekniker-inom-brandlarm",
+      "route_name": "tekniker-inom-brandlarm-17",
+      "route": "/lediga-jobb/tekniker-inom-brandlarm-17/",
+      "description": "Är du en erfaren brandlarmstekniker som trivs med tekniska utmaningar, spännande projekt och kollegor som verkligen kan sin sak? Då kan SEAL Scandinavia vara din nästa arbetsgivare!",
+      "organization": "SEAL Scandinavia AB",
       "location": "Storstockholm",
       "publish_date": "2026-12-21",
       "status": "active",
@@ -79,19 +92,6 @@
       "description": "Dannbergs Mark & VVS AB (DMV) grundades 2016 av Johan Dannberg och är ett väletablerat VVS-företag med rötterna i norrländsk yrkesstolthet. Med över 45 års samlad branscherfarenhet hos företagets ledning har DMV byggt…",
       "organization": "Dannbergs Mark och VVS AB",
       "location": "Göteborg",
-      "publish_date": "2026-12-01",
-      "status": "active",
-      "aliases": []
-    },
-    {
-      "id": "17",
-      "title": "Tekniker inom Brandlarm",
-      "slug": "tekniker-inom-brandlarm",
-      "route_name": "tekniker-inom-brandlarm-17",
-      "route": "/lediga-jobb/tekniker-inom-brandlarm-17/",
-      "description": "Är du en erfaren brandlarmstekniker som trivs med tekniska utmaningar, spännande projekt och kollegor som verkligen kan sin sak? Då kan SEAL Scandinavia vara din nästa arbetsgivare!",
-      "organization": "SEAL Scandinavia AB",
-      "location": "Storstockholm",
       "publish_date": "2026-12-01",
       "status": "active",
       "aliases": []
