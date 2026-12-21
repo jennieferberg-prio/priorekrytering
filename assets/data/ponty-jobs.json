@@ -1,7 +1,17 @@
 {
   "generated_from": "Ponty",
-  "version": "0939e8486e6e595b",
+  "version": "6b60920acedf8909",
   "jobs": [
+    {
+      "id": "22",
+      "title": "Reliningstekniker till RM Relining",
+      "slug": "reliningstekniker-till-rm-relining",
+      "route": "/lediga-jobb/reliningstekniker-till-rm-relining-22/",
+      "organization": "RM Relining & Bygg AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-21",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-134-17f1.png"
+    },
     {
       "id": "15",
       "title": "Ansvarig VVS-Montör/Ledande montör med stora möjligheter",
