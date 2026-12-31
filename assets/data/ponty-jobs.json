@@ -1,7 +1,17 @@
 {
   "generated_from": "Ponty",
-  "version": "16ad642eeacabafe",
+  "version": "e9abf8f91ac1e85c",
   "jobs": [
+    {
+      "id": "26",
+      "title": "Serviceelektriker till S2 Elektriska",
+      "slug": "serviceelektriker-till-s2-elektriska",
+      "route": "/lediga-jobb/serviceelektriker-till-s2-elektriska-26/",
+      "organization": "S2 Elektriska AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-31",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-15-ba68.png"
+    },
     {
       "id": "22",
       "title": "Reliningstekniker till RM Relining",

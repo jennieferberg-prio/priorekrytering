@@ -1,7 +1,20 @@
 {
   "generated_from": "Ponty",
-  "version": "16ad642eeacabafe",
+  "version": "e9abf8f91ac1e85c",
   "jobs": [
+    {
+      "id": "26",
+      "title": "Serviceelektriker till S2 Elektriska",
+      "slug": "serviceelektriker-till-s2-elektriska",
+      "route_name": "serviceelektriker-till-s2-elektriska-26",
+      "route": "/lediga-jobb/serviceelektriker-till-s2-elektriska-26/",
+      "description": "Är du serviceelektriker och vill ha ett varierat arbete på ett väletablerat bolag?",
+      "organization": "S2 Elektriska AB",
+      "location": "Storstockholm",
+      "publish_date": "2026-12-31",
+      "status": "active",
+      "aliases": []
+    },
     {
       "id": "22",
       "title": "Reliningstekniker till RM Relining",
