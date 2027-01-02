@@ -1,7 +1,17 @@
 {
   "generated_from": "Ponty",
-  "version": "e9abf8f91ac1e85c",
+  "version": "7b7476068332f8e8",
   "jobs": [
+    {
+      "id": "24",
+      "title": "Spoltekniker till RM Relining",
+      "slug": "spoltekniker-till-rm-relining",
+      "route": "/lediga-jobb/spoltekniker-till-rm-relining-24/",
+      "organization": "RM Relining & Bygg AB",
+      "location": "Storstockholm",
+      "publish_date": "2027-01-02",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-134-17f1.png"
+    },
     {
       "id": "26",
       "title": "Serviceelektriker till S2 Elektriska",

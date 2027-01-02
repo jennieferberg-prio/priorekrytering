@@ -1,7 +1,20 @@
 {
   "generated_from": "Ponty",
-  "version": "e9abf8f91ac1e85c",
+  "version": "7b7476068332f8e8",
   "jobs": [
+    {
+      "id": "24",
+      "title": "Spoltekniker till RM Relining",
+      "slug": "spoltekniker-till-rm-relining",
+      "route_name": "spoltekniker-till-rm-relining-24",
+      "route": "/lediga-jobb/spoltekniker-till-rm-relining-24/",
+      "description": "Har du erfarenhet av spolning och avloppssystem och vill ta nästa steg i din karriär hos ett framgångsrikt företag med höga ambitioner? Trivs du i en självständig roll där problemlösning, variation och kundkontakt är…",
+      "organization": "RM Relining & Bygg AB",
+      "location": "Storstockholm",
+      "publish_date": "2027-01-02",
+      "status": "active",
+      "aliases": []
+    },
     {
       "id": "26",
       "title": "Serviceelektriker till S2 Elektriska",
