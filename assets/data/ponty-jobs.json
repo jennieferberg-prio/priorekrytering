@@ -1,7 +1,17 @@
 {
   "generated_from": "Ponty",
-  "version": "7b7476068332f8e8",
+  "version": "a530f585a9b7d32b",
   "jobs": [
+    {
+      "id": "25",
+      "title": "Rörinspektör till RM Relining",
+      "slug": "rorinspektor-till-rm-relining",
+      "route": "/lediga-jobb/rorinspektor-till-rm-relining-25/",
+      "organization": "RM Relining & Bygg AB",
+      "location": "Storstockholm",
+      "publish_date": "2027-01-02",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-134-17f1.png"
+    },
     {
       "id": "24",
       "title": "Spoltekniker till RM Relining",

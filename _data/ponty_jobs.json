@@ -1,7 +1,20 @@
 {
   "generated_from": "Ponty",
-  "version": "7b7476068332f8e8",
+  "version": "a530f585a9b7d32b",
   "jobs": [
+    {
+      "id": "25",
+      "title": "Rörinspektör till RM Relining",
+      "slug": "rorinspektor-till-rm-relining",
+      "route_name": "rorinspektor-till-rm-relining-25",
+      "route": "/lediga-jobb/rorinspektor-till-rm-relining-25/",
+      "description": "Har du erfarenhet av avancerad rörinspektion och vill ta nästa steg i din karriär hos ett framgångsrikt företag inom relining? Trivs du i en teknisk och självständig roll där din kompetens gör skillnad för både kunden…",
+      "organization": "RM Relining & Bygg AB",
+      "location": "Storstockholm",
+      "publish_date": "2027-01-02",
+      "status": "active",
+      "aliases": []
+    },
     {
       "id": "24",
       "title": "Spoltekniker till RM Relining",
