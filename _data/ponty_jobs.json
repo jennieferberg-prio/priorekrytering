@@ -1,6 +1,6 @@
 {
   "generated_from": "Ponty",
-  "version": "a530f585a9b7d32b",
+  "version": "8efa3d0e88a8762e",
   "jobs": [
     {
       "id": "25",
@@ -22,6 +22,19 @@
       "route_name": "spoltekniker-till-rm-relining-24",
       "route": "/lediga-jobb/spoltekniker-till-rm-relining-24/",
       "description": "Har du erfarenhet av spolning och avloppssystem och vill ta nästa steg i din karriär hos ett framgångsrikt företag med höga ambitioner? Trivs du i en självständig roll där problemlösning, variation och kundkontakt är…",
+      "organization": "RM Relining & Bygg AB",
+      "location": "Storstockholm",
+      "publish_date": "2027-01-02",
+      "status": "active",
+      "aliases": []
+    },
+    {
+      "id": "23",
+      "title": "Säljare inom husrelining till RM Relining",
+      "slug": "saljare-inom-husrelining-till-rm-relining",
+      "route_name": "saljare-inom-husrelining-till-rm-relining-23",
+      "route": "/lediga-jobb/saljare-inom-husrelining-till-rm-relining-23/",
+      "description": "Är du säljare med erfarenhet inom relining? Kanske har du tidigare arbetat med relining på den tekniska sidan? \nDå kan detta vara rätt jobb för dig!",
       "organization": "RM Relining & Bygg AB",
       "location": "Storstockholm",
       "publish_date": "2027-01-02",

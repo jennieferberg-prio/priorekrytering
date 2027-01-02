@@ -1,6 +1,6 @@
 {
   "generated_from": "Ponty",
-  "version": "a530f585a9b7d32b",
+  "version": "8efa3d0e88a8762e",
   "jobs": [
     {
       "id": "25",
@@ -17,6 +17,16 @@
       "title": "Spoltekniker till RM Relining",
       "slug": "spoltekniker-till-rm-relining",
       "route": "/lediga-jobb/spoltekniker-till-rm-relining-24/",
+      "organization": "RM Relining & Bygg AB",
+      "location": "Storstockholm",
+      "publish_date": "2027-01-02",
+      "logo_url": "https://pnty-prs3.s3.eu-west-1.amazonaws.com/priorekrytering/logo-134-17f1.png"
+    },
+    {
+      "id": "23",
+      "title": "Säljare inom husrelining till RM Relining",
+      "slug": "saljare-inom-husrelining-till-rm-relining",
+      "route": "/lediga-jobb/saljare-inom-husrelining-till-rm-relining-23/",
       "organization": "RM Relining & Bygg AB",
       "location": "Storstockholm",
       "publish_date": "2027-01-02",
